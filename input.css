@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sunubleu: #002664;
+  --color-sunujaune: #FECB00;
+  --color-sunurouge: #C60C30;
+}
