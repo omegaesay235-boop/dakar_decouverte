@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Découvrez les lieux culturels, naturels et incontournables de Dakar.">
+    <title>Dakar Découverte | Explorez Dakar</title>
+    <link href="./output.css" rel="stylesheet">
+</head>
+<body class="bg-slate-50 text-slate-800">
+    <!-- Navigation commune aux pages du site ; data-favorite-count est actualisé par favorites.js. -->
+    <header class="bg-white shadow-sm">
+        <nav aria-label="Navigation principale" class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-6 py-4 sm:flex-row">
+            <a href="index.html" class="text-2xl font-bold text-blue-700 transition hover:text-blue-800 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700">Dakar Découverte</a>
+            <div class="flex flex-wrap items-center justify-center gap-4 sm:gap-6">
+                <a href="index.html" aria-current="page" class="font-semibold text-blue-700 hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700">Accueil</a>
+                <a href="lieux.html" class="text-slate-600 hover:text-blue-700 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700">Découvrir les lieux</a>
+                <a href="favoris.html" class="text-slate-600 hover:text-blue-700 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700">Mes favoris (<span data-favorite-count>0</span>)</a>
+                <a href="proposer.html" class="rounded-lg bg-blue-700 px-5 py-2 text-white transition hover:bg-blue-800 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700">Proposer un lieu</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Vidéo décorative de la page d'accueil ; la sourdine permet la lecture automatique. -->
+        <section class="relative isolate flex min-h-[600px] items-center justify-center overflow-hidden text-center">
+            <video autoplay muted loop playsinline preload="auto" aria-hidden="true" class="absolute inset-0 -z-10 h-full w-full object-cover">
+                <source src="./vidéo/dakar-background.mp4" type="video/mp4">
+            </video>
+            <div aria-hidden="true" class="absolute inset-0 -z-10 bg-black/60"></div>
+            <div class="max-w-4xl px-6 py-20 text-white">
+                <p class="mb-4 font-semibold uppercase tracking-widest text-blue-300">Bienvenue à Dakar</p>
+                <h1 class="mb-6 text-4xl font-bold md:text-6xl">Découvrez Dakar autrement</h1>
+                <p class="mb-8 text-lg leading-relaxed text-slate-200 md:text-xl">
+                    Explorez les trésors culturels, les paysages magnifiques et les lieux incontournables de la région de Dakar.
+                </p>
+                <div class="flex flex-col justify-center gap-4 sm:flex-row">
+                    <a href="lieux.html" class="rounded-lg bg-blue-600 px-8 py-3 font-semibold text-white transition hover:bg-blue-700 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">Explorer les lieux</a>
+                    <a href="proposer.html" class="rounded-lg border border-white bg-white/10 px-8 py-3 font-semibold text-white transition hover:bg-white/20 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">Proposer un lieu</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sélection de trois lieux ; chaque carte renvoie vers sa fiche détaillée. -->
+        <section aria-labelledby="selection-title" class="mx-auto max-w-7xl px-6 py-16">
+            <div class="mb-8 flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+                <div>
+                    <p class="mb-2 font-semibold uppercase tracking-widest text-blue-700">À ne pas manquer</p>
+                    <h2 id="selection-title" class="text-3xl font-bold">Quelques lieux à découvrir</h2>
+                </div>
+                <a href="lieux.html" class="font-semibold text-blue-700 underline underline-offset-4 hover:text-blue-800">Voir les six lieux</a>
+            </div>
+            <!-- Les boutons partagent leurs identifiants avec les autres pages de favoris. -->
+            <div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+                <article class="overflow-hidden rounded-xl bg-white shadow-sm">
+                    <img src="vidéo/Île de Gorée.avif" alt="Illustration de l'île de Gorée et de ses maisons colorées" class="h-52 w-full object-cover">
+                    <div class="p-6">
+                        <p class="mb-2 text-sm font-semibold uppercase tracking-wide text-blue-700">Patrimoine</p>
+                        <h3 class="mb-2 text-xl font-bold">Île de Gorée</h3>
+                        <p class="mb-4 text-slate-600">Une île chargée d'histoire, connue pour ses ruelles et ses maisons colorées.</p>
+                        <button type="button" data-favorite-toggle="ile-goree" data-place-name="l'île de Gorée" aria-pressed="false" class="mb-4 inline-flex items-center gap-2 rounded-lg border border-slate-300 px-4 py-2 font-semibold text-blue-700 transition hover:bg-blue-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"><span data-favorite-icon aria-hidden="true">♡</span><span data-favorite-label>Ajouter aux favoris</span></button>
+                        <a href="fiche-lieu.html#ile-goree" class="font-semibold text-blue-700 underline underline-offset-4 hover:text-blue-800">Découvrir la fiche</a>
+                    </div>
+                </article>
+                <article class="overflow-hidden rounded-xl bg-white shadow-sm">
+                    <img src="vidéo/Monument-de-la-renaissance-africaine.jpg" alt="Illustration du Monument de la Renaissance africaine" class="h-52 w-full object-cover">
+                    <div class="p-6">
+                        <p class="mb-2 text-sm font-semibold uppercase tracking-wide text-blue-700">Culture</p>
+                        <h3 class="mb-2 text-xl font-bold">Monument de la Renaissance africaine</h3>
+                        <p class="mb-4 text-slate-600">Un monument emblématique perché sur l'une des collines des Mamelles.</p>
+                        <button type="button" data-favorite-toggle="monument" data-place-name="le Monument de la Renaissance africaine" aria-pressed="false" class="mb-4 inline-flex items-center gap-2 rounded-lg border border-slate-300 px-4 py-2 font-semibold text-blue-700 transition hover:bg-blue-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"><span data-favorite-icon aria-hidden="true">♡</span><span data-favorite-label>Ajouter aux favoris</span></button>
+                        <a href="fiche-lieu.html#monument" class="font-semibold text-blue-700 underline underline-offset-4 hover:text-blue-800">Découvrir la fiche</a>
+                    </div>
+                </article>
+                <article class="overflow-hidden rounded-xl bg-white shadow-sm">
+                    <img src="vidéo/Lac rose.jpg" alt="Illustration du lac Retba aux reflets roses" class="h-52 w-full object-cover">
+                    <div class="p-6">
+                        <p class="mb-2 text-sm font-semibold uppercase tracking-wide text-blue-700">Nature</p>
+                        <h3 class="mb-2 text-xl font-bold">Lac Retba</h3>
+                        <p class="mb-4 text-slate-600">Un lac salé remarquable par ses couleurs et les paysages qui l'entourent.</p>
+                        <button type="button" data-favorite-toggle="lac-retba" data-place-name="le lac Retba" aria-pressed="false" class="mb-4 inline-flex items-center gap-2 rounded-lg border border-slate-300 px-4 py-2 font-semibold text-blue-700 transition hover:bg-blue-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"><span data-favorite-icon aria-hidden="true">♡</span><span data-favorite-label>Ajouter aux favoris</span></button>
+                        <a href="fiche-lieu.html#lac-retba" class="font-semibold text-blue-700 underline underline-offset-4 hover:text-blue-800">Découvrir la fiche</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!-- Coordonnées et informations générales du site. -->
+    <footer id="footer" class="bg-slate-900 px-6 py-8 text-center text-white">
+        <p class="font-semibold">Dakar Découverte</p>
+        <p class="mt-2">Une sélection de lieux à explorer dans la région de Dakar.</p>
+        <p class="mt-2"><a href="mailto:info@dakardecouverte.sn" class="underline underline-offset-4 hover:text-blue-300">info@dakardecouverte.sn</a> · +221 11 123 45 67</p>
+        <p class="mt-4 text-sm text-slate-200">&copy; 2026 Dakar Découverte · Réalisation : DJEGOLREOUNOUDJI OMEGA</p>
+    </footer>
+    <script src="favorites.js"></script>
+</body>
+</html>
