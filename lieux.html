@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Parcourez six lieux culturels et naturels à découvrir dans la région de Dakar.">
+    <title>Les lieux à découvrir | Dakar Découverte</title>
+    <link href="./output.css" rel="stylesheet">
+</head>
+<body class="bg-slate-50 text-slate-800">
+    <!-- Navigation commune ; le compteur de favoris est mis à jour côté navigateur. -->
+    <header class="bg-white shadow-sm">
+        <nav aria-label="Navigation principale" class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-6 py-4 sm:flex-row">
+            <a href="index.html" class="text-2xl font-bold text-blue-700 transition hover:text-blue-800 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700">Dakar Découverte</a>
+            <div class="flex flex-wrap items-center justify-center gap-4 sm:gap-6">
+                <a href="index.html" class="text-slate-600 hover:text-blue-700 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700">Accueil</a>
+                <a href="lieux.html" aria-current="page" class="font-semibold text-blue-700 hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700">Découvrir les lieux</a>
+                <a href="favoris.html" class="text-slate-600 hover:text-blue-700 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700">Mes favoris (<span data-favorite-count>0</span>)</a>
+                <a href="proposer.html" class="rounded-lg bg-blue-700 px-5 py-2 text-white transition hover:bg-blue-800 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700">Proposer un lieu</a>
+            </div>
+        </nav>
+    </header>
+    <main class="mx-auto max-w-7xl px-6 py-12">
+        <div class="mb-10 max-w-3xl">
+            <p class="mb-2 font-semibold uppercase tracking-widest text-blue-700">Patrimoine, culture et nature</p>
+            <h1 class="mb-4 text-4xl font-bold">Les lieux à découvrir</h1>
+            <p class="text-lg leading-relaxed text-slate-600">De l'île de Gorée aux espaces naturels de la presqu'île, voici six idées pour explorer Dakar et ses environs.</p>
+        </div>
+        <!-- Les contrôles filtrent les cartes localement, sans requête vers un serveur. -->
+        <form id="place-filters" role="search" class="mb-8 grid grid-cols-1 gap-4 rounded-xl bg-white p-6 shadow-sm sm:grid-cols-2 lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)_auto] lg:items-end">
+            <div>
+                <label for="place-search" class="mb-2 block font-semibold">Rechercher un lieu par son nom ou sa zone</label>
+                <input id="place-search" name="search" type="search" placeholder="Ex. Gorée, Ouakam..." class="w-full rounded-lg border border-slate-300 px-4 py-3 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+            </div>
+            <div>
+                <label for="place-category" class="mb-2 block font-semibold">Filtrer par catégorie</label>
+                <select id="place-category" name="category" class="w-full rounded-lg border border-slate-300 bg-white px-4 py-3 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+                    <option value="all">Toutes les catégories</option>
+                    <option value="patrimoine">Patrimoine</option>
+                    <option value="culture">Culture</option>
+                    <option value="nature">Nature</option>
+                    <option value="loisirs-nature">Loisirs et nature</option>
+                    <option value="vie-locale">Vie locale</option>
+                </select>
+            </div>
+            <button type="reset" class="rounded-lg border border-slate-300 px-5 py-3 font-semibold text-blue-700 transition hover:bg-blue-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Effacer</button>
+        </form>
+        <p id="place-results" role="status" aria-live="polite" class="mb-6 text-slate-600">6 lieux à découvrir.</p>
+        <p id="place-empty" hidden class="mb-6 rounded-xl bg-white p-6 text-slate-600 shadow-sm">Aucun lieu ne correspond à votre recherche. Modifiez les critères ou sélectionnez « Effacer ».</p>
+        <!-- data-place-* fournit à lieux.js le nom, la zone et la catégorie à comparer. -->
+        <div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            <article data-place-card data-place-name="Île de Gorée" data-place-area="au large de Dakar" data-place-category="patrimoine" class="overflow-hidden rounded-xl bg-white shadow-sm">
+                <img src="https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcSsmRqwlKnBMaSPFF51v0VoGnGJ8SwhpAWl63IvZPV5pxsJRDBRQLqnbyf_J-8SOGFGjrUO_Sx0NnEPXF8" alt="Maisons colorées et ruelles historiques de l'île de Gorée" loading="lazy" class="h-52 w-full object-cover">
+                <div class="p-6">
+                    <p class="mb-2 text-sm font-semibold uppercase tracking-wide text-blue-700">Patrimoine</p>
+                    <h2 class="mb-2 text-xl font-bold">Île de Gorée</h2>
+                    <p class="mb-2 text-slate-600">Adresse : au large de Dakar, accès par la chaloupe depuis le port.</p>
+                    <p class="mb-4 text-slate-600">Ruelles historiques, maisons colorées et vue sur l'Atlantique.</p>
+                    <button type="button" data-favorite-toggle="ile-goree" data-place-name="l'île de Gorée" aria-pressed="false" class="mb-4 inline-flex items-center gap-2 rounded-lg border border-slate-300 px-4 py-2 font-semibold text-blue-700 transition hover:bg-blue-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"><span data-favorite-icon aria-hidden="true">♡</span><span data-favorite-label>Ajouter aux favoris</span></button>
+                    <a href="fiche-lieu.html#ile-goree" class="font-semibold text-blue-700 underline underline-offset-4 hover:text-blue-800">Voir la fiche détaillée</a>
+                </div>
+            </article>
+            <article data-place-card data-place-name="Monument de la Renaissance africaine" data-place-area="Mamelles, Ouakam, Dakar" data-place-category="culture" class="overflow-hidden rounded-xl bg-white shadow-sm">
+                <img src="https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcQKhn1bl8I0F1HOsjBTImuzckZcx-DITcngdkiybzZETs1ceElt5qWo1JNAvrsLmyc6QAfA0otzjn6cZM0" alt="Monument de la Renaissance africaine sur la colline des Mamelles" loading="lazy" class="h-52 w-full object-cover">
+                <div class="p-6">
+                    <p class="mb-2 text-sm font-semibold uppercase tracking-wide text-blue-700">Culture</p>
+                    <h2 class="mb-2 text-xl font-bold">Monument de la Renaissance africaine</h2>
+                    <p class="mb-2 text-slate-600">Adresse : quartier des Mamelles, Ouakam, Dakar.</p>
+                    <p class="mb-4 text-slate-600">Un monument emblématique offrant un panorama sur la presqu'île.</p>
+                    <button type="button" data-favorite-toggle="monument" data-place-name="le Monument de la Renaissance africaine" aria-pressed="false" class="mb-4 inline-flex items-center gap-2 rounded-lg border border-slate-300 px-4 py-2 font-semibold text-blue-700 transition hover:bg-blue-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"><span data-favorite-icon aria-hidden="true">♡</span><span data-favorite-label>Ajouter aux favoris</span></button>
+                    <a href="fiche-lieu.html#monument" class="font-semibold text-blue-700 underline underline-offset-4 hover:text-blue-800">Voir la fiche détaillée</a>
+                </div>
+            </article>
+            <article data-place-card data-place-name="Lac Retba" data-place-area="région de Dakar, nord-est de la presqu'île" data-place-category="nature" class="overflow-hidden rounded-xl bg-white shadow-sm">
+                <img src="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcTn-w_CPWSXapA7jI4n21_Rz0DBaa-gHsvjUS8MRUfzU303D0dKUTd4W2ysQWyWaf9082CwYvGlpBRC508" alt="Pirogues en bois sur les rives rosées du lac Retba" loading="lazy" class="h-52 w-full object-cover">
+                <div class="p-6">
+                    <p class="mb-2 text-sm font-semibold uppercase tracking-wide text-blue-700">Nature</p>
+                    <h2 class="mb-2 text-xl font-bold">Lac Retba</h2>
+                    <p class="mb-2 text-slate-600">Adresse : région de Dakar, au nord-est de la presqu'île.</p>
+                    <p class="mb-4 text-slate-600">Un lac salé connu pour ses teintes changeantes et ses dunes.</p>
+                    <button type="button" data-favorite-toggle="lac-retba" data-place-name="le lac Retba" aria-pressed="false" class="mb-4 inline-flex items-center gap-2 rounded-lg border border-slate-300 px-4 py-2 font-semibold text-blue-700 transition hover:bg-blue-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"><span data-favorite-icon aria-hidden="true">♡</span><span data-favorite-label>Ajouter aux favoris</span></button>
+                    <a href="fiche-lieu.html#lac-retba" class="font-semibold text-blue-700 underline underline-offset-4 hover:text-blue-800">Voir la fiche détaillée</a>
+                </div>
+            </article>
+            <article data-place-card data-place-name="Phare des Mamelles" data-place-area="Mamelles, Ouakam, Dakar" data-place-category="patrimoine" class="overflow-hidden rounded-xl bg-white shadow-sm">
+                <img src="https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcSbbqRFsWiqo7fDHjLO2M6s7PNXpymAIhSylmcq-5x4snc0hOHv9Cp7jjGV7cfURcfKW3biCX_KUXaJDIw" alt="Phare des Mamelles dominant la côte dakaroise" loading="lazy" class="h-52 w-full object-cover">
+                <div class="p-6">
+                    <p class="mb-2 text-sm font-semibold uppercase tracking-wide text-blue-700">Patrimoine</p>
+                    <h2 class="mb-2 text-xl font-bold">Phare des Mamelles</h2>
+                    <p class="mb-2 text-slate-600">Adresse : colline des Mamelles, Ouakam, Dakar.</p>
+                    <p class="mb-4 text-slate-600">Un phare historique situé sur un point élevé de la côte dakaroise.</p>
+                    <button type="button" data-favorite-toggle="phare-mamelles" data-place-name="le Phare des Mamelles" aria-pressed="false" class="mb-4 inline-flex items-center gap-2 rounded-lg border border-slate-300 px-4 py-2 font-semibold text-blue-700 transition hover:bg-blue-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"><span data-favorite-icon aria-hidden="true">♡</span><span data-favorite-label>Ajouter aux favoris</span></button>
+                    <a href="fiche-lieu.html#phare-mamelles" class="font-semibold text-blue-700 underline underline-offset-4 hover:text-blue-800">Voir la fiche détaillée</a>
+                </div>
+            </article>
+            <article data-place-card data-place-name="Parc forestier et zoologique de Hann" data-place-area="Hann, Dakar" data-place-category="loisirs-nature" class="overflow-hidden rounded-xl bg-white shadow-sm">
+                <img src="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcRhp8RiS6F_IPTh-0xW6e5Kz8z7OCeiKDffDT7_5U4M86CdymWviHPs7qWsgiEq4HDx5xLjiNRPTvp_hjw" alt="Visiteurs dans le parc forestier et zoologique de Hann" loading="lazy" class="h-52 w-full object-cover">
+                <div class="p-6">
+                    <p class="mb-2 text-sm font-semibold uppercase tracking-wide text-blue-700">Loisirs et nature</p>
+                    <h2 class="mb-2 text-xl font-bold">Parc forestier et zoologique de Hann</h2>
+                    <p class="mb-2 text-slate-600">Adresse : Hann, arrondissement de la commune de Hann-Bel-Air.</p>
+                    <p class="mb-4 text-slate-600">Un espace vert pour se promener et découvrir la faune et la flore.</p>
+                    <button type="button" data-favorite-toggle="parc-hann" data-place-name="le Parc forestier et zoologique de Hann" aria-pressed="false" class="mb-4 inline-flex items-center gap-2 rounded-lg border border-slate-300 px-4 py-2 font-semibold text-blue-700 transition hover:bg-blue-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"><span data-favorite-icon aria-hidden="true">♡</span><span data-favorite-label>Ajouter aux favoris</span></button>
+                    <a href="fiche-lieu.html#parc-hann" class="font-semibold text-blue-700 underline underline-offset-4 hover:text-blue-800">Voir la fiche détaillée</a>
+                </div>
+            </article>
+            <article data-place-card data-place-name="Marché Sandaga" data-place-area="Dakar-Plateau, Dakar" data-place-category="vie-locale" class="overflow-hidden rounded-xl bg-white shadow-sm">
+                <img src="https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcRHzaQtXAvr25PKz-IzOMoftPgqfBnfSdN6xVSOUAuxhzYArUQRqBqWkjdILzC_L2JsjseopBvilcnvrhg" alt="Allées animées du marché Sandaga à Dakar" loading="lazy" class="h-52 w-full object-cover">
+                <div class="p-6">
+                    <p class="mb-2 text-sm font-semibold uppercase tracking-wide text-blue-700">Vie locale</p>
+                    <h2 class="mb-2 text-xl font-bold">Marché Sandaga</h2>
+                    <p class="mb-2 text-slate-600">Adresse : centre-ville, Dakar-Plateau.</p>
+                    <p class="mb-4 text-slate-600">Un marché animé pour découvrir l'artisanat et les saveurs locales.</p>
+                    <button type="button" data-favorite-toggle="marche-sandaga" data-place-name="le Marché Sandaga" aria-pressed="false" class="mb-4 inline-flex items-center gap-2 rounded-lg border border-slate-300 px-4 py-2 font-semibold text-blue-700 transition hover:bg-blue-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"><span data-favorite-icon aria-hidden="true">♡</span><span data-favorite-label>Ajouter aux favoris</span></button>
+                    <a href="fiche-lieu.html#marche-sandaga" class="font-semibold text-blue-700 underline underline-offset-4 hover:text-blue-800">Voir la fiche détaillée</a>
+                </div>
+            </article>
+        </div>
+    </main>
+    <footer class="bg-slate-900 px-6 py-8 text-center text-white">
+        <p><a href="index.html" class="underline underline-offset-4 hover:text-blue-300">Retour à l'accueil</a> · <a href="favoris.html" class="underline underline-offset-4 hover:text-blue-300">Mes favoris</a> · <a href="proposer.html" class="underline underline-offset-4 hover:text-blue-300">Proposer un lieu</a></p>
+        <p class="mt-4 text-sm text-slate-200">&copy; 2026 Dakar Découverte</p>
+    </footer>
+    <!-- Favoris partagés et logique de recherche/filtrage de cette page. -->
+    <script src="favorites.js"></script>
+    <script src="lieux.js"></script>
+</body>
+</html>
