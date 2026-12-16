@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Informations pratiques, histoire et galerie photo pour chaque lieu à visiter dans la région de Dakar.">
+    <title>Fiche détaillée | Dakar Découverte</title>
+    <link href="./output.css" rel="stylesheet">
+    <link href="./fiche-lieu.css" rel="stylesheet">
+</head>
+<body class="bg-slate-50 text-slate-800">
+    <header class="bg-white shadow-sm">
+        <nav aria-label="Navigation principale" class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-6 py-4 sm:flex-row">
+            <a href="index.html" class="text-2xl font-bold text-blue-700 transition hover:text-blue-800 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700">Dakar Découverte</a>
+            <div class="flex flex-wrap items-center justify-center gap-4 sm:gap-6">
+                <a href="index.html" class="text-slate-600 hover:text-blue-700 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700">Accueil</a>
+                <a href="lieux.html" class="font-semibold text-blue-700 hover:text-blue-800 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700">Liste des lieux</a>
+                <a href="favoris.html" class="text-slate-600 hover:text-blue-700 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700">Mes favoris (<span data-favorite-count>0</span>)</a>
+                <a href="proposer.html" class="rounded-lg bg-blue-700 px-5 py-2 text-white transition hover:bg-blue-800 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700">Proposer un lieu</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="mx-auto max-w-4xl px-6 py-10">
+        <div class="mb-6">
+            <a href="lieux.html" class="inline-flex items-center gap-2 font-semibold text-blue-700 hover:text-blue-800 hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700">← Retour à la liste des lieux</a>
+        </div>
+
+        <!-- 1. ÎLE DE GORÉE -->
+        <article id="ile-goree" data-place-detail data-title="Île de Gorée" class="overflow-hidden rounded-xl bg-white shadow-sm">
+            <div class="place-carousel" aria-label="Galerie photos de l'île de Gorée">
+                <img src="https://www.tripsavvy.com/thmb/8kV2N4TFA4f7stHT-KdIfwJqhpU=/5126x3423/filters:no_upscale():max_bytes(150000):strip_icc()/GettyImages-527507816-5c3928ac46e0fb00013db56b.jpg" alt="Maisons colorées et ruelles historiques de l'île de Gorée" class="carousel-slide is-active">
+                <img src="https://static.wixstatic.com/media/108ff4_1821e7be54044ae095bbe061c57ce71a~mv2.jpg/v1/fill/w_980,h_737,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/108ff4_1821e7be54044ae095bbe061c57ce71a~mv2.jpg" alt="Vue sur la côte et l'architecture historique de Gorée" class="carousel-slide">
+                <img src="https://www.tripsavvy.com/thmb/rfNUDtIcblQhpe59LHSU87KcvlU=/960x0/filters:no_upscale():max_bytes(150000):strip_icc()/GettyImages-142569913-58e23f123df78c5162ac02ea.jpg" alt="L'océan Atlantique vu depuis la côte sénégalaise" class="carousel-slide">
+                <button type="button" class="carousel-btn carousel-btn--prev" aria-label="Photo précédente">&#10094;</button>
+                <button type="button" class="carousel-btn carousel-btn--next" aria-label="Photo suivante">&#10095;</button>
+                <div class="carousel-dots" role="tablist" aria-label="Choisir une photo"></div>
+            </div>
+            <div class="p-6 sm:p-8">
+                <p class="mb-2 font-semibold uppercase tracking-wide text-blue-700">Patrimoine mondial UNESCO · Île de Gorée</p>
+                <h1 class="mb-4 text-3xl font-bold">Île de Gorée</h1>
+                <p class="mb-6 leading-relaxed text-slate-600">À environ 3,5 km au large de la presqu'île du Cap-Vert, cette île sans voiture de 28 hectares concentre plusieurs siècles d'histoire atlantique. Ses demeures aux murs ocre, rose et safran bordées de bougainvilliers contrastent avec la gravité de ses lieux de mémoire.</p>
+
+                <div class="mb-6 grid grid-cols-1 gap-4 rounded-lg bg-slate-50 p-5 sm:grid-cols-2">
+                    <div>
+                        <h2 class="mb-2 font-bold text-slate-900">Étapes historiques sur l'île</h2>
+                        <ul class="list-disc space-y-1.5 pl-5 text-sm text-slate-600">
+                            <li><strong>La Maison des Esclaves :</strong> édifice emblématique du XVIII<sup>e</sup> siècle et sa célèbre « porte du voyage sans retour » ouvrant sur l'océan.</li>
+                            <li><strong>Le Castel :</strong> plateau basaltique fortifié au sud de l'île, offrant une vue panoramique sur la rade de Dakar et les vestiges d'anciennes batteries côtières.</li>
+                            <li><strong>Le Fort d'Estrées :</strong> ancienne citadelle abritant le musée historique du Sénégal (vérifier l'ouverture selon les périodes de rénovation).</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h2 class="mb-2 font-bold text-slate-900">Logistique de la traversée</h2>
+                        <ul class="space-y-1.5 text-sm text-slate-600">
+                            <li><strong>Embarcadère :</strong> gare maritime de Dakar (boulevard de la Libération, près du port autonome).</li>
+                            <li><strong>Durée en chaloupe :</strong> environ 20 minutes par traversée.</li>
+                            <li><strong>Formalités :</strong> pièce d'identité obligatoire à la billetterie et taxe communale d'accès à l'île en sus du billet.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <p class="mb-6 rounded-lg border-l-4 border-blue-700 bg-blue-50/60 p-4 text-sm text-slate-700"><strong>Conseil sur place :</strong> Privilégiez une chaloupe du matin (autour de 7 h 30 ou 10 h) pour arpenter les ruelles dans le calme avant l'affluence, et prévoyez des chaussures plates adaptées aux pavés et au sable.</p>
+
+                <div class="flex flex-wrap items-center gap-4">
+                    <button type="button" data-favorite-toggle="ile-goree" data-place-name="l'île de Gorée" aria-pressed="false" class="inline-flex items-center gap-2 rounded-lg border border-slate-300 px-4 py-2.5 font-semibold text-blue-700 transition hover:bg-blue-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"><span data-favorite-icon aria-hidden="true">♡</span><span data-favorite-label>Ajouter aux favoris</span></button>
+                    <a href="lieux.html" class="inline-flex items-center gap-2 rounded-lg bg-blue-700 px-5 py-2.5 font-semibold text-white transition hover:bg-blue-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">← Retour à la liste des lieux</a>
+                </div>
+            </div>
+        </article>
+
+        <!-- 2. MONUMENT DE LA RENAISSANCE AFRICAINE -->
+        <article id="monument" data-place-detail data-title="Monument de la Renaissance africaine" hidden class="overflow-hidden rounded-xl bg-white shadow-sm">
+            <div class="place-carousel" aria-label="Galerie photos du Monument de la Renaissance africaine">
+                <img src="https://www.senegal-online.com/wp-content/uploads/2021/01/Dakar_statue-renaissance-africaine.jpg" alt="Statue monumentale du Monument de la Renaissance africaine à Dakar" class="carousel-slide is-active">
+                <img src="https://discover-senegal.com/wp-content/uploads/2019/05/Monument_de_la_Renaissance_africaine.jpg" alt="Panorama sur la côte atlantique depuis les hauteurs de Dakar" class="carousel-slide">
+                <img src="https://media.routard.com/image/93/1/photo.1520931.c1000x570.jpg" alt="Coucher de soleil sur l'océan Atlantique au large de Ouakam" class="carousel-slide">
+                <button type="button" class="carousel-btn carousel-btn--prev" aria-label="Photo précédente">&#10094;</button>
+                <button type="button" class="carousel-btn carousel-btn--next" aria-label="Photo suivante">&#10095;</button>
+                <div class="carousel-dots" role="tablist" aria-label="Choisir une photo"></div>
+            </div>
+            <div class="p-6 sm:p-8">
+                <p class="mb-2 font-semibold uppercase tracking-wide text-blue-700">Culture & Panorama · Ouakam</p>
+                <h1 class="mb-4 text-3xl font-bold">Monument de la Renaissance africaine</h1>
+                <p class="mb-6 leading-relaxed text-slate-600">Inauguré en avril 2010 au sommet de l'une des deux collines volcaniques des Mamelles (à environ 100 mètres d'altitude), cet ensemble sculptural en bronze et cuivre de 52 mètres de haut domine toute la pointe ouest du continent africain.</p>
+
+                <div class="mb-6 space-y-4 rounded-lg bg-slate-50 p-5 text-sm text-slate-600">
+                    <div>
+                        <h2 class="mb-1 font-bold text-slate-900">Lecture de l'œuvre</h2>
+                        <p>La sculpture représente un couple et leur enfant tournés vers l'océan Atlantique : l'homme porte l'enfant sur son bras gauche tout en pointant l'horizon du doigt, symbolisant l'ouverture de l'Afrique vers l'avenir après des siècles de domination.</p>
+                    </div>
+                    <div class="grid grid-cols-1 gap-4 pt-2 sm:grid-cols-2">
+                        <div>
+                            <h2 class="mb-1 font-bold text-slate-900">Les 198 marches</h2>
+                            <p>L'accès au parvis s'effectue par un escalier monumental de près de 200 marches, très prisé des Dakarois en fin d'après-midi pour le sport et les photos.</p>
+                        </div>
+                        <div>
+                            <h2 class="mb-1 font-bold text-slate-900">Visite intérieure & belvédère</h2>
+                            <p>Le socle abrite des salles d'exposition et un ascenseur permet généralement de monter jusqu'à un belvédère aménagé dans la tête de la statue (billetterie sur place).</p>
+                        </div>
+                    </div>
+                </div>
+
+                <p class="mb-6 text-sm text-slate-600"><strong>Localisation & accès :</strong> Route de la Corniche Ouest / quartier des Mamelles, Ouakam. Accès facile en taxi ou bus depuis le Plateau ou les Almadies ; arrivée recommandée vers 17 h 30 pour le coucher du soleil sur l'Atlantique.</p>
+
+                <div class="flex flex-wrap items-center gap-4">
+                    <button type="button" data-favorite-toggle="monument" data-place-name="le Monument de la Renaissance africaine" aria-pressed="false" class="inline-flex items-center gap-2 rounded-lg border border-slate-300 px-4 py-2.5 font-semibold text-blue-700 transition hover:bg-blue-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"><span data-favorite-icon aria-hidden="true">♡</span><span data-favorite-label>Ajouter aux favoris</span></button>
+                    <a href="lieux.html" class="inline-flex items-center gap-2 rounded-lg bg-blue-700 px-5 py-2.5 font-semibold text-white transition hover:bg-blue-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">← Retour à la liste des lieux</a>
+                </div>
+            </div>
+        </article>
+
+        <!-- 3. LAC RETBA -->
+        <article id="lac-retba" data-place-detail data-title="Lac Retba (Lac Rose)" hidden class="overflow-hidden rounded-xl bg-white shadow-sm">
+            <div class="place-carousel" aria-label="Galerie photos du lac Retba">
+                <img src="https://www.en-vols.com/wp-content/uploads/afmm/2025/11/lac-rose-senegal.jpg" alt="Reflets rosés d'un lac salé sous le soleil" class="carousel-slide is-active">
+                <img src="https://news.cgtn.com/news/326b444e796b7a6333566d54/img/0edd0fa7-0e53-4b29-955f-8561ee249987.jpg" alt="Dunes de sable bordant la lagune et la Grande Côte" class="carousel-slide">
+                <img src="https://d1bvpoagx8hqbg.cloudfront.net/originals/la-visite-lac-rose-0d3002385aaaf7e36bb9d1fbd7ef378d.jpg" alt="Embarcations traditionnelles en bois sur les rives du lac" class="carousel-slide">
+                <button type="button" class="carousel-btn carousel-btn--prev" aria-label="Photo précédente">&#10094;</button>
+                <button type="button" class="carousel-btn carousel-btn--next" aria-label="Photo suivante">&#10095;</button>
+                <div class="carousel-dots" role="tablist" aria-label="Choisir une photo"></div>
+            </div>
+            <div class="p-6 sm:p-8">
+                <p class="mb-2 font-semibold uppercase tracking-wide text-blue-700">Site naturel · Niaga / Nord-Est de Dakar</p>
+                <h1 class="mb-4 text-3xl font-bold">Lac Retba (Lac Rose)</h1>
+                <p class="mb-6 leading-relaxed text-slate-600">À environ 35 km au nord-est du centre-ville de Dakar, cette lagune côtière séparée de l'océan par un cordon de dunes est célèbre pour sa salinité extrême (pouvant atteindre plus de 300 g de sel par litre, proche de la mer Morte) et ses reflets rosés.</p>
+
+                <div class="mb-6 grid grid-cols-1 gap-4 rounded-lg bg-slate-50 p-5 text-sm text-slate-600 sm:grid-cols-3">
+                    <div>
+                        <h2 class="mb-1 font-bold text-slate-900">Pourquoi l'eau est-elle rose ?</h2>
+                        <p>La teinte provient de la micro-algue halophile <em>Dunaliella salina</em>, qui produit un pigment rouge pour résister au sel et au fort ensoleillement. La couleur est plus marquée en saison sèche (novembre à juin) quand le soleil est au zénith.</p>
+                    </div>
+                    <div>
+                        <h2 class="mb-1 font-bold text-slate-900">Le travail des sauniers</h2>
+                        <p>Des milliers de récoltants extraient le sel au fond du lac à l'aide de pelles et de pirogues en bois, après s'être enduit la peau de beurre de karité pour se protéger de la corrosion saline.</p>
+                    </div>
+                    <div>
+                        <h2 class="mb-1 font-bold text-slate-900">Activités sur les rives</h2>
+                        <p>Traversée en pirogue traditionnelle, baignade flottante (rinçage à l'eau douce indispensable juste après) et excursion dans les dunes jusqu'à la Grande Côte.</p>
+                    </div>
+                </div>
+
+                <p class="mb-6 text-sm text-slate-600"><strong>Accès & météo :</strong> Environ 45 minutes à 1 h 15 de route selon la circulation via la VDN ou l'autoroute à péage sortie Keur Massar / Rufisque. Les épisodes de fortes pluies d'hivernage peuvent temporairement diluer le sel et atténuer la couleur rose.</p>
+
+                <div class="flex flex-wrap items-center gap-4">
+                    <button type="button" data-favorite-toggle="lac-retba" data-place-name="le lac Retba" aria-pressed="false" class="inline-flex items-center gap-2 rounded-lg border border-slate-300 px-4 py-2.5 font-semibold text-blue-700 transition hover:bg-blue-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"><span data-favorite-icon aria-hidden="true">♡</span><span data-favorite-label>Ajouter aux favoris</span></button>
+                    <a href="lieux.html" class="inline-flex items-center gap-2 rounded-lg bg-blue-700 px-5 py-2.5 font-semibold text-white transition hover:bg-blue-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">← Retour à la liste des lieux</a>
+                </div>
+            </div>
+        </article>
+
+        <!-- 4. PHARE DES MAMELLES -->
+        <article id="phare-mamelles" data-place-detail data-title="Phare des Mamelles" hidden class="overflow-hidden rounded-xl bg-white shadow-sm">
+            <div class="place-carousel" aria-label="Galerie photos du Phare des Mamelles">
+                <img src="https://www.discoversenegal.com/wp-content/uploads/2026/01/Le-phare-des-Mamelles-Dakar-Senegal-1.webp" alt="Phare blanc dressé sur la colline face à l'océan Atlantique" class="carousel-slide is-active">
+                <img src="https://media-cdn.tripadvisor.com/media/photo-s/0f/0b/7d/26/phare-des-mamelles-sunset.jpg" alt="Vue sur la côte rocheuse et la plage de Ouakam en contrebas" class="carousel-slide">
+                <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1c/7e/f4/30/caption.jpg?w=1200&h=-1&s=1" alt="Horizon atlantique depuis les hauteurs de la presqu'île du Cap-Vert" class="carousel-slide">
+                <button type="button" class="carousel-btn carousel-btn--prev" aria-label="Photo précédente">&#10094;</button>
+                <button type="button" class="carousel-btn carousel-btn--next" aria-label="Photo suivante">&#10095;</button>
+                <div class="carousel-dots" role="tablist" aria-label="Choisir une photo"></div>
+            </div>
+            <div class="p-6 sm:p-8">
+                <p class="mb-2 font-semibold uppercase tracking-wide text-blue-700">Patrimoine maritime · Mamelles</p>
+                <h1 class="mb-4 text-3xl font-bold">Phare des Mamelles</h1>
+                <p class="mb-6 leading-relaxed text-slate-600">Construit en 1864 sur la colline occidentale des Mamelles, ce phare blanc haut d'environ 16 mètres (dont le foyer culmine à près de 120 mètres au-dessus du niveau de la mer) est le plus ancien de Dakar et l'un des repères maritimes majeurs d'Afrique de l'Ouest.</p>
+
+                <div class="mb-6 rounded-lg bg-slate-50 p-5 text-sm text-slate-600">
+                    <h2 class="mb-2 font-bold text-slate-900">Ce qui rend le site singulier</h2>
+                    <ul class="list-disc space-y-2 pl-5">
+                        <li><strong>Une optique de grande portée :</strong> son faisceau lumineux guide les navires approchant de la pointe des Almadies, le point le plus occidental du continent africain, à plus de 50 kilomètres au large.</li>
+                        <li><strong>Un panorama à 360° :</strong> depuis l'esplanade de la colline, le regard embrasse la mosquée de la Divinité en contrebas sur la plage de Ouakam, la presqu'île des Almadies et le Monument de la Renaissance sur la colline voisine.</li>
+                        <li><strong>Ambiance en soirée :</strong> le site accueille régulièrement un espace de restauration en plein air et des soirées musicales avec vue sur le littoral illuminé.</li>
+                    </ul>
+                </div>
+
+                <p class="mb-6 text-sm text-slate-600"><strong>Accès :</strong> Route du Phare des Mamelles, Ouakam (à quelques minutes de voiture du Monument de la Renaissance). L'accès à la lanterne intérieure reste soumis à l'autorisation du gardien sur place ; prévoir un coupe-vent en raison des alizés côtiers.</p>
+
+                <div class="flex flex-wrap items-center gap-4">
+                    <button type="button" data-favorite-toggle="phare-mamelles" data-place-name="le Phare des Mamelles" aria-pressed="false" class="inline-flex items-center gap-2 rounded-lg border border-slate-300 px-4 py-2.5 font-semibold text-blue-700 transition hover:bg-blue-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"><span data-favorite-icon aria-hidden="true">♡</span><span data-favorite-label>Ajouter aux favoris</span></button>
+                    <a href="lieux.html" class="inline-flex items-center gap-2 rounded-lg bg-blue-700 px-5 py-2.5 font-semibold text-white transition hover:bg-blue-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">← Retour à la liste des lieux</a>
+                </div>
+            </div>
+        </article>
+
+        <!-- 5. PARC FORESTIER ET ZOOLOGIQUE DE HANN -->
+        <article id="parc-hann" data-place-detail data-title="Parc forestier et zoologique de Hann" hidden class="overflow-hidden rounded-xl bg-white shadow-sm">
+            <div class="place-carousel" aria-label="Galerie photos du parc forestier et zoologique de Hann">
+                <img src="https://discover-senegal.com/wp-content/uploads/2019/05/Parc-Zoologique-de-Hann1.jpg" alt="Allée ombragée bordée de grands arbres tropicaux au parc de Hann" class="carousel-slide is-active">
+                <img src="https://media-cdn.tripadvisor.com/media/photo-s/0c/55/20/08/lions.jpg" alt="Végétation luxuriante et sentier pédestre dans le parc forestier" class="carousel-slide">
+                <img src="https://wartakepri.co.id/wp-content/uploads/2016/01/Mini-Zoo-Kijang-Bintan.jpg" alt="Faune et oiseaux observés dans la réserve naturelle" class="carousel-slide">
+                <button type="button" class="carousel-btn carousel-btn--prev" aria-label="Photo précédente">&#10094;</button>
+                <button type="button" class="carousel-btn carousel-btn--next" aria-label="Photo suivante">&#10095;</button>
+                <div class="carousel-dots" role="tablist" aria-label="Choisir une photo"></div>
+            </div>
+            <div class="p-6 sm:p-8">
+                <p class="mb-2 font-semibold uppercase tracking-wide text-blue-700">Poumon vert & Biodiversité · Hann-Bel-Air</p>
+                <h1 class="mb-4 text-3xl font-bold">Parc forestier et zoologique de Hann</h1>
+                <p class="mb-6 leading-relaxed text-slate-600">Créé en 1903 comme jardin d'essai botanique pour acclimater des essences tropicales, ce domaine d'environ 60 hectares constitue le principal poumon vert de l'agglomération dakaroise et un refuge pour l'avifaune locale et migratrice.</p>
+
+                <div class="mb-6 grid grid-cols-1 gap-4 rounded-lg bg-slate-50 p-5 text-sm text-slate-600 sm:grid-cols-2">
+                    <div>
+                        <h2 class="mb-1 font-bold text-slate-900">Arboretum et flore</h2>
+                        <p>Ses allées ombragées abritent plus d'une centaine d'espèces végétales : baobabs, fromagers centenaires, palmiers royaux, filaos et bambous géants offrant une fraîcheur rare en pleine ville.</p>
+                    </div>
+                    <div>
+                        <h2 class="mb-1 font-bold text-slate-900">Espace zoologique & sensibilisation</h2>
+                        <p>La partie zoologique présente des espèces emblématiques de la faune ouest-africaine (lions, chimpanzés, singes patas, crocodiles du Nil, tortues sillonnées et oiseaux d'eau) dans une vocation pédagogique.</p>
+                    </div>
+                </div>
+
+                <p class="mb-6 text-sm text-slate-600"><strong>Infos pratiques :</strong> Situé à Hann-Bel-Air, à proximité de la baie de Hann et accessible depuis l'autoroute (sortie Hann / Patte d'Oie). Idéal pour une sortie en famille le matin ou le week-end ; prévoir de l'eau et un répulsif anti-moustiques en fin de journée.</p>
+
+                <div class="flex flex-wrap items-center gap-4">
+                    <button type="button" data-favorite-toggle="parc-hann" data-place-name="le Parc forestier et zoologique de Hann" aria-pressed="false" class="inline-flex items-center gap-2 rounded-lg border border-slate-300 px-4 py-2.5 font-semibold text-blue-700 transition hover:bg-blue-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"><span data-favorite-icon aria-hidden="true">♡</span><span data-favorite-label>Ajouter aux favoris</span></button>
+                    <a href="lieux.html" class="inline-flex items-center gap-2 rounded-lg bg-blue-700 px-5 py-2.5 font-semibold text-white transition hover:bg-blue-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">← Retour à la liste des lieux</a>
+                </div>
+            </div>
+        </article>
+
+        <!-- 6. MARCHÉ SANDAGA -->
+        <article id="marche-sandaga" data-place-detail data-title="Marché Sandaga" hidden class="overflow-hidden rounded-xl bg-white shadow-sm">
+            <div class="place-carousel" aria-label="Galerie photos du marché Sandaga">
+                <img src="https://www.leral.net/photo/art/grande/13643378-20002492.jpg?v=1495206889" alt="Étalages colorés de tissus wax et bazins dans les galeries commerçantes" class="carousel-slide">
+                <img src="https://i.pinimg.com/originals/37/a3/7c/37a37cf14eddba1eda8f29d0218f0ae4.jpg" alt="Allées commerçantes animées et étals colorés du quartier Sandaga" class="carousel-slide is-active">
+                <img src="https://tse4.mm.bing.net/th/id/OIP.Yoo07pYGzckeLAPqSUZijgHaE6?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Étal de fruits tropicaux, épices et produits locaux au cœur du marché" class="carousel-slide">
+                <button type="button" class="carousel-btn carousel-btn--prev" aria-label="Photo précédente">&#10094;</button>
+                <button type="button" class="carousel-btn carousel-btn--next" aria-label="Photo suivante">&#10095;</button>
+                <div class="carousel-dots" role="tablist" aria-label="Choisir une photo"></div>
+            </div>
+            <div class="p-6 sm:p-8">
+                <p class="mb-2 font-semibold uppercase tracking-wide text-blue-700">Vie urbaine & Artisanat · Dakar-Plateau</p>
+                <h1 class="mb-4 text-3xl font-bold">Marché Sandaga</h1>
+                <p class="mb-6 leading-relaxed text-slate-600">Carrefour commercial historique situé à la jonction des avenues Émile Badiane et Lamine Guèye, Sandaga est le cœur battant du commerce dakarois. Même après la fermeture et la réhabilitation de sa halle principale de style néo-soudanais (érigée en 1933), l'effervescence commerciale se poursuit dans toutes les rues adjacentes.</p>
+
+                <div class="mb-6 rounded-lg bg-slate-50 p-5 text-sm text-slate-600">
+                    <h2 class="mb-2 font-bold text-slate-900">Que trouve-t-on dans les galeries et rues alentour ?</h2>
+                    <div class="grid grid-cols-1 gap-3 sm:grid-cols-2">
+                        <p><strong>Textiles & confection :</strong> bazins riches, tissus wax, pagnes tissés et ateliers de tailleurs réalisant des tenues sur mesure en quelques heures.</p>
+                        <p><strong>Artisanat & saveurs :</strong> maroquinerie, bijoux en argent et perles, épices, encens traditionnels (<em>thiouraye</em>), mangues et jus locaux (bissap, bouye).</p>
+                    </div>
+                </div>
+
+                <p class="mb-6 text-sm text-slate-600"><strong>Conseils d'immersion :</strong> Visitez le quartier entre 9 h et 13 h pour profiter de l'animation tout en évitant la foule dense de fin d'après-midi. Prévoyez de la petite monnaie en francs CFA, gardez vos effets personnels près de vous dans les ruelles étroites et prenez le temps d'échanger avec les commerçants pour négocier les prix avec courtoisie.</p>
+
+                <div class="flex flex-wrap items-center gap-4">
+                    <button type="button" data-favorite-toggle="marche-sandaga" data-place-name="le Marché Sandaga" aria-pressed="false" class="inline-flex items-center gap-2 rounded-lg border border-slate-300 px-4 py-2.5 font-semibold text-blue-700 transition hover:bg-blue-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"><span data-favorite-icon aria-hidden="true">♡</span><span data-favorite-label>Ajouter aux favoris</span></button>
+                    <a href="lieux.html" class="inline-flex items-center gap-2 rounded-lg bg-blue-700 px-5 py-2.5 font-semibold text-white transition hover:bg-blue-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">← Retour à la liste des lieux</a>
+                </div>
+            </div>
+        </article>
+    </main>
+
+    <footer class="bg-slate-900 px-6 py-8 text-center text-white">
+        <p><a href="index.html" class="underline underline-offset-4 hover:text-blue-300">Retour à l'accueil</a> · <a href="lieux.html" class="underline underline-offset-4 hover:text-blue-300">Liste des lieux</a> · <a href="favoris.html" class="underline underline-offset-4 hover:text-blue-300">Mes favoris</a></p>
+        <p class="mt-4 text-sm text-slate-200">&copy; 2026 Dakar Découverte</p>
+    </footer>
+
+    <script src="favorites.js"></script>
+    <script src="fiche-lieu.js"></script>
+</body>
+</html>
