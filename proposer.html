@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Suggérez un lieu à faire découvrir dans la région de Dakar.">
+    <title>Proposer un lieu | Dakar Découverte</title>
+    <link href="./output.css" rel="stylesheet">
+</head>
+<body class="bg-slate-50 text-slate-800">
+    <!-- Navigation commune aux pages du site. -->
+    <header class="bg-white shadow-sm">
+        <nav aria-label="Navigation principale" class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-6 py-4 sm:flex-row">
+            <a href="index.html" class="text-2xl font-bold text-blue-700 transition hover:text-blue-800 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700">Dakar Découverte</a>
+            <div class="flex flex-wrap items-center justify-center gap-4 sm:gap-6">
+                <a href="index.html" class="text-slate-600 hover:text-blue-700 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700">Accueil</a>
+                <a href="lieux.html" class="text-slate-600 hover:text-blue-700 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700">Découvrir les lieux</a>
+                <a href="favoris.html" class="text-slate-600 hover:text-blue-700 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700">Mes favoris (<span data-favorite-count>0</span>)</a>
+                <a href="proposer.html" aria-current="page" class="rounded-lg bg-blue-700 px-5 py-2 font-semibold text-white hover:bg-blue-800 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700">Proposer un lieu</a>
+            </div>
+        </nav>
+    </header>
+    <main class="mx-auto max-w-3xl px-6 py-12">
+        <p class="mb-2 font-semibold uppercase tracking-widest text-blue-700">Partagez votre découverte</p>
+        <h1 class="mb-4 text-4xl font-bold">Proposer un lieu</h1>
+        <p class="mb-8 text-lg leading-relaxed text-slate-600">Vous connaissez un endroit à faire découvrir ? Renseignez les informations ci-dessous.</p>
+        <!-- Formulaire de démonstration : les champs requis sont contrôlés par le navigateur, sans envoi de données. -->
+        <form id="suggestion-form" class="space-y-6 rounded-xl bg-white p-6 shadow-sm sm:p-8">
+            <div>
+                <label for="name" class="mb-2 block font-semibold">Nom du lieu <span aria-hidden="true" class="text-red-700">*</span></label>
+                <input id="name" name="name" type="text" required class="w-full rounded-lg border border-slate-300 px-4 py-3 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+            </div>
+            <div>
+                <label for="category" class="mb-2 block font-semibold">Catégorie <span aria-hidden="true" class="text-red-700">*</span></label>
+                <select id="category" name="category" required class="w-full rounded-lg border border-slate-300 bg-white px-4 py-3 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+                    <option value="">Choisir une catégorie</option>
+                    <option>Culture et patrimoine</option>
+                    <option>Nature et loisirs</option>
+                    <option>Restaurant</option>
+                    <option>Marché et artisanat</option>
+                    <option>Autre</option>
+                </select>
+            </div>
+            <div>
+                <label for="address" class="mb-2 block font-semibold">Adresse ou zone <span aria-hidden="true" class="text-red-700">*</span></label>
+                <input id="address" name="address" type="text" required class="w-full rounded-lg border border-slate-300 px-4 py-3 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+            </div>
+            <div>
+                <label for="description" class="mb-2 block font-semibold">Description <span aria-hidden="true" class="text-red-700">*</span></label>
+                <textarea id="description" name="description" rows="5" required class="w-full rounded-lg border border-slate-300 px-4 py-3 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"></textarea>
+            </div>
+            <div>
+                <label for="image" class="mb-2 block font-semibold">Adresse d'une image <span class="font-normal text-slate-600">(facultatif)</span></label>
+                <input id="image" name="image" type="url" placeholder="https://exemple.sn/image.jpg" class="w-full rounded-lg border border-slate-300 px-4 py-3 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+            </div>
+            <div>
+                <label for="hours" class="mb-2 block font-semibold">Horaires ou indication à leur sujet</label>
+                <input id="hours" name="hours" type="text" class="w-full rounded-lg border border-slate-300 px-4 py-3 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+            </div>
+            <p class="text-sm leading-relaxed text-slate-600">Maquette statique : les informations saisies ne sont pas envoyées ni enregistrées.</p>
+            <button type="submit" class="rounded-lg bg-blue-700 px-6 py-3 font-semibold text-white transition hover:bg-blue-800 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700">Vérifier la proposition</button>
+            <p id="form-message" role="status" aria-live="polite" class="hidden rounded-lg bg-slate-100 p-4 text-slate-800"></p>
+        </form>
+    </main>
+    <footer class="bg-slate-900 px-6 py-8 text-center text-white">
+        <p><a href="index.html" class="underline underline-offset-4 hover:text-blue-300">Retour à l'accueil</a> · <a href="lieux.html" class="underline underline-offset-4 hover:text-blue-300">Découvrir les lieux</a></p>
+        <p class="mt-4 text-sm text-slate-200">&copy; 2026 Dakar Découverte</p>
+    </footer>
+    <!-- Gère uniquement le message local de démonstration après validation. -->
+    <script>
+        // Remplace l'envoi serveur par un message de confirmation pour cette maquette statique.
+        document.getElementById("suggestion-form").addEventListener("submit", function (event) {
+            event.preventDefault();
+            var message = document.getElementById("form-message");
+            message.textContent = "Les champs obligatoires sont remplis. Cette maquette ne transmet pas votre proposition.";
+            message.classList.remove("hidden");
+        });
+    </script>
+    <script src="favorites.js"></script>
+</body>
+</html>

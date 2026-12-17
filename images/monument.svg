@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440">
+  <!-- Illustration vectorielle du Monument de la Renaissance africaine. -->
+  <defs>
+    <!-- Dégradés du ciel et de la colline qui encadre le monument. -->
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#75c5dc"/><stop offset="1" stop-color="#e5f1d7"/></linearGradient>
+    <linearGradient id="hill" x2="0" y2="1"><stop stop-color="#75994b"/><stop offset="1" stop-color="#355d42"/></linearGradient>
+  </defs>
+  <!-- Ciel, soleil et reliefs des Mamelles. -->
+  <path fill="url(#sky)" d="M0 0h800v440H0z"/>
+  <circle cx="640" cy="85" r="43" fill="#ffd46a"/>
+  <path fill="#8bb277" d="M0 310q200-140 400-12t400-5v147H0z"/>
+  <path fill="url(#hill)" d="M0 370q230-150 450-55t350-40v165H0z"/>
+  <!-- Socle et silhouette du monument, dessinés par couches de formes. -->
+  <path fill="#d9b866" d="M252 366h296l55 74H197z"/>
+  <path fill="#bd704b" d="M364 194q5-56 43-82 32-19 64 1l42 48 52 21-5 18-61-9-39-29-12 44 31 39-2 111h-39l-15-82-17 83h-41l1-123-22-47-33 10-19 46-27-8 22-65z"/>
+  <path fill="#95583f" d="M393 137q20-40 57-43 31-2 50 30l-11 45-59 8z"/>
+  <path fill="#e7c77b" d="M348 328h202v14H348zm-17 27h237v14H331z"/>
+</svg>

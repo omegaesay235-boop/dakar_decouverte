@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440">
+  <!-- Illustration vectorielle d'une façade et d'étals du marché Sandaga. -->
+  <defs>
+    <!-- Dégradé chaud du ciel en arrière-plan. -->
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#f2c986"/><stop offset="1" stop-color="#f8e6bd"/></linearGradient>
+  </defs>
+  <!-- Ciel, murs du marché et toit principal. -->
+  <path fill="url(#sky)" d="M0 0h800v440H0z"/>
+  <path fill="#d4774c" d="M76 143h648v297H76z"/>
+  <path fill="#f4d8a5" d="M98 170h604v270H98z"/>
+  <path fill="#a9543e" d="M52 136h696l-39-63H94z"/>
+  <!-- Auvents colorés et comptoirs des différentes échoppes. -->
+  <path fill="#e9a757" d="M52 136h91v47H52zm182 0h91v47h-91zm182 0h91v47h-91zm182 0h59v47h-59z"/>
+  <path fill="#764b38" d="M125 196h128v244H125zm211 0h128v244H336zm211 0h128v244H547z"/>
+  <path fill="#f0c77b" d="M142 214h94v87h-94zm211 0h94v87h-94zm211 0h94v87h-94z"/>
+  <path fill="#4c8172" d="M142 320h94v120h-94zm211 0h94v120h-94zm211 0h94v120h-94z"/>
+  <!-- Sol et enseignes qui détaillent les vitrines. -->
+  <path fill="#f2dfb5" d="M0 410h800v30H0z"/>
+  <path fill="#d4563e" d="M158 242h62v19h-62zm211 0h62v19h-62zm211 0h62v19h-62z"/>
+</svg>

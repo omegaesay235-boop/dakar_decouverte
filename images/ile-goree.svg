@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440">
+  <!-- Illustration vectorielle de Gorée ; viewBox conserve les proportions à toute taille. -->
+  <defs>
+    <!-- Dégradés du ciel et de la mer. -->
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#f8d7a5"/><stop offset="1" stop-color="#f7edd1"/></linearGradient>
+    <linearGradient id="sea" x2="0" y2="1"><stop stop-color="#36a4b8"/><stop offset="1" stop-color="#12617f"/></linearGradient>
+  </defs>
+  <!-- Arrière-plan, soleil, mer et ligne de côte. -->
+  <path fill="url(#sky)" d="M0 0h800v270H0z"/>
+  <circle cx="650" cy="90" r="44" fill="#ffd36a"/>
+  <path fill="url(#sea)" d="M0 250h800v190H0z"/>
+  <path fill="#f3c985" d="M0 276q190-40 370 0t430-6v35H0z"/>
+  <!-- Façades, toits et ouvertures des maisons de l'île. -->
+  <path fill="#dc704f" d="M144 168h130v127H144z"/><path fill="#f5d6a5" d="M130 160h158v20H130z"/>
+  <path fill="#f8ead2" d="M302 192h125v106H302z"/><path fill="#bd5c49" d="M288 184h153v18H288z"/>
+  <path fill="#e9a74f" d="M459 172h116v125H459z"/><path fill="#f5d6a5" d="M446 164h142v18H446z"/>
+  <path fill="#623f37" d="M181 219h28v76h-28zm164 21h30v58h-30zm150-35h25v90h-25zm45 16h31v39h-31z"/>
+  <!-- Premier plan qui suggère les façades et les quais. -->
+  <path fill="#f3c985" d="M0 318q150-22 300 0t300 0 200 3v119H0z"/>
+  <path fill="#b95442" d="M0 336q120-18 240 0v104H0z"/><path fill="#e9a74f" d="M248 338q135-20 270 0v102H248z"/>
+</svg>

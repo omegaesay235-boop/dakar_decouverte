@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440">
+  <!-- Illustration vectorielle d'une allée dans le parc forestier de Hann. -->
+  <defs>
+    <!-- Dégradés du ciel et du chemin au centre de l'image. -->
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#a7d7e3"/><stop offset="1" stop-color="#e9e9bd"/></linearGradient>
+    <linearGradient id="path" x2="0" y2="1"><stop stop-color="#d9bd7a"/><stop offset="1" stop-color="#f0d99c"/></linearGradient>
+  </defs>
+  <!-- Ciel, sol et chemin qui conduit vers l'arrière-plan. -->
+  <path fill="url(#sky)" d="M0 0h800v440H0z"/>
+  <path fill="#598b57" d="M0 255q150-64 300 0t300-4 200 0v189H0z"/>
+  <path fill="url(#path)" d="M315 242h170q-28 92 126 198H190q155-105 125-198z"/>
+  <!-- Cimes, troncs et feuillages encadrent l'allée. -->
+  <path fill="#4a754b" d="M42 145q50-98 120 0 62-135 133 0 48-86 104 0v141H42z"/>
+  <path fill="#34724d" d="M495 147q55-121 128-4 65-147 137 0v144H495z"/>
+  <path fill="#735438" d="M120 210h29v116h-29zm112-56h33v153h-33zm402 26h31v131h-31zm89-50h35v184h-35z"/>
+  <path fill="#75a95e" d="M0 305q58-69 116 0v135H0zm697-8q51-73 103 0v143H697z"/>
+  <!-- Repères lumineux dessinés sur le chemin. -->
+  <path fill="#f6e8b6" d="M391 242h18v50h-18zm0 73h18v36h-18z"/>
+</svg>

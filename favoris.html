@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Retrouvez les lieux de Dakar que vous avez ajoutés à vos favoris.">
+    <title>Mes favoris | Dakar Découverte</title>
+    <link href="./output.css" rel="stylesheet">
+</head>
+<body class="bg-slate-50 text-slate-800">
+    <!-- Navigation commune ; le compteur reflète le nombre de lieux enregistrés localement. -->
+    <header class="bg-white shadow-sm">
+        <nav aria-label="Navigation principale" class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-6 py-4 sm:flex-row">
+            <a href="index.html" class="text-2xl font-bold text-blue-700 transition hover:text-blue-800 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700">Dakar Découverte</a>
+            <div class="flex flex-wrap items-center justify-center gap-4 sm:gap-6">
+                <a href="index.html" class="text-slate-600 hover:text-blue-700 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700">Accueil</a>
+                <a href="lieux.html" class="text-slate-600 hover:text-blue-700 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700">Découvrir les lieux</a>
+                <a href="favoris.html" aria-current="page" class="font-semibold text-blue-700 hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700">Mes favoris (<span data-favorite-count>0</span>)</a>
+                <a href="proposer.html" class="rounded-lg bg-blue-700 px-5 py-2 text-white transition hover:bg-blue-800 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700">Proposer un lieu</a>
+            </div>
+        </nav>
+    </header>
+    <main class="mx-auto max-w-7xl px-6 py-12">
+        <p class="mb-2 font-semibold uppercase tracking-widest text-blue-700">Votre sélection</p>
+        <h1 class="mb-4 text-4xl font-bold">Mes lieux favoris</h1>
+        <p class="mb-8 text-lg leading-relaxed text-slate-600">Les lieux ajoutés à vos favoris sont mémorisés dans ce navigateur.</p>
+        <p data-favorites-empty class="rounded-xl bg-white p-6 text-slate-600 shadow-sm">Vous n'avez pas encore ajouté de lieu. Parcourez la <a href="lieux.html" class="font-semibold text-blue-700 underline underline-offset-4 hover:text-blue-800">liste des lieux</a> et sélectionnez « Ajouter aux favoris ».</p>
+        <!-- Chaque carte est affichée par favorites.js seulement si son identifiant est enregistré. -->
+        <div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            <article data-favorite-card="ile-goree" hidden class="overflow-hidden rounded-xl bg-white shadow-sm">
+                <img src="images/ile-goree.svg" alt="Maisons colorées et mer autour de l'île de Gorée" class="h-52 w-full object-cover">
+                <div class="space-y-4 p-6">
+                    <div><p class="mb-2 text-sm font-semibold uppercase tracking-wide text-blue-700">Patrimoine</p><h2 class="text-xl font-bold">Île de Gorée</h2></div>
+                    <a href="fiche-lieu.html#ile-goree" class="block font-semibold text-blue-700 underline underline-offset-4 hover:text-blue-800">Découvrir la fiche</a>
+                    <button type="button" data-favorite-toggle="ile-goree" data-place-name="l'île de Gorée" aria-pressed="false" class="inline-flex items-center gap-2 rounded-lg border border-slate-300 px-4 py-2 font-semibold text-blue-700 transition hover:bg-blue-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"><span data-favorite-icon aria-hidden="true">♡</span><span data-favorite-label>Ajouter aux favoris</span></button>
+                </div>
+            </article>
+            <article data-favorite-card="monument" hidden class="overflow-hidden rounded-xl bg-white shadow-sm">
+                <img src="images/monument.svg" alt="Monument de la Renaissance africaine sur les Mamelles" class="h-52 w-full object-cover">
+                <div class="space-y-4 p-6">
+                    <div><p class="mb-2 text-sm font-semibold uppercase tracking-wide text-blue-700">Culture</p><h2 class="text-xl font-bold">Monument de la Renaissance africaine</h2></div>
+                    <a href="fiche-lieu.html#monument" class="block font-semibold text-blue-700 underline underline-offset-4 hover:text-blue-800">Découvrir la fiche</a>
+                    <button type="button" data-favorite-toggle="monument" data-place-name="le Monument de la Renaissance africaine" aria-pressed="false" class="inline-flex items-center gap-2 rounded-lg border border-slate-300 px-4 py-2 font-semibold text-blue-700 transition hover:bg-blue-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"><span data-favorite-icon aria-hidden="true">♡</span><span data-favorite-label>Ajouter aux favoris</span></button>
+                </div>
+            </article>
+            <article data-favorite-card="lac-retba" hidden class="overflow-hidden rounded-xl bg-white shadow-sm">
+                <img src="images/lac-rose.svg" alt="Rives rosées du lac Retba" class="h-52 w-full object-cover">
+                <div class="space-y-4 p-6">
+                    <div><p class="mb-2 text-sm font-semibold uppercase tracking-wide text-blue-700">Nature</p><h2 class="text-xl font-bold">Lac Retba</h2></div>
+                    <a href="fiche-lieu.html#lac-retba" class="block font-semibold text-blue-700 underline underline-offset-4 hover:text-blue-800">Découvrir la fiche</a>
+                    <button type="button" data-favorite-toggle="lac-retba" data-place-name="le lac Retba" aria-pressed="false" class="inline-flex items-center gap-2 rounded-lg border border-slate-300 px-4 py-2 font-semibold text-blue-700 transition hover:bg-blue-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"><span data-favorite-icon aria-hidden="true">♡</span><span data-favorite-label>Ajouter aux favoris</span></button>
+                </div>
+            </article>
+            <article data-favorite-card="phare-mamelles" hidden class="overflow-hidden rounded-xl bg-white shadow-sm">
+                <img src="images/phare-mamelles.svg" alt="Phare des Mamelles dominant l'océan" class="h-52 w-full object-cover">
+                <div class="space-y-4 p-6">
+                    <div><p class="mb-2 text-sm font-semibold uppercase tracking-wide text-blue-700">Patrimoine</p><h2 class="text-xl font-bold">Phare des Mamelles</h2></div>
+                    <a href="fiche-lieu.html#phare-mamelles" class="block font-semibold text-blue-700 underline underline-offset-4 hover:text-blue-800">Découvrir la fiche</a>
+                    <button type="button" data-favorite-toggle="phare-mamelles" data-place-name="le Phare des Mamelles" aria-pressed="false" class="inline-flex items-center gap-2 rounded-lg border border-slate-300 px-4 py-2 font-semibold text-blue-700 transition hover:bg-blue-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"><span data-favorite-icon aria-hidden="true">♡</span><span data-favorite-label>Ajouter aux favoris</span></button>
+                </div>
+            </article>
+            <article data-favorite-card="parc-hann" hidden class="overflow-hidden rounded-xl bg-white shadow-sm">
+                <img src="images/parc-hann.svg" alt="Allée ombragée du parc forestier de Hann" class="h-52 w-full object-cover">
+                <div class="space-y-4 p-6">
+                    <div><p class="mb-2 text-sm font-semibold uppercase tracking-wide text-blue-700">Loisirs et nature</p><h2 class="text-xl font-bold">Parc forestier et zoologique de Hann</h2></div>
+                    <a href="fiche-lieu.html#parc-hann" class="block font-semibold text-blue-700 underline underline-offset-4 hover:text-blue-800">Découvrir la fiche</a>
+                    <button type="button" data-favorite-toggle="parc-hann" data-place-name="le Parc forestier et zoologique de Hann" aria-pressed="false" class="inline-flex items-center gap-2 rounded-lg border border-slate-300 px-4 py-2 font-semibold text-blue-700 transition hover:bg-blue-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"><span data-favorite-icon aria-hidden="true">♡</span><span data-favorite-label>Ajouter aux favoris</span></button>
+                </div>
+            </article>
+            <article data-favorite-card="marche-sandaga" hidden class="overflow-hidden rounded-xl bg-white shadow-sm">
+                <img src="images/marche-sandaga.svg" alt="Échoppes du marché Sandaga à Dakar" class="h-52 w-full object-cover">
+                <div class="space-y-4 p-6">
+                    <div><p class="mb-2 text-sm font-semibold uppercase tracking-wide text-blue-700">Vie locale</p><h2 class="text-xl font-bold">Marché Sandaga</h2></div>
+                    <a href="fiche-lieu.html#marche-sandaga" class="block font-semibold text-blue-700 underline underline-offset-4 hover:text-blue-800">Découvrir la fiche</a>
+                    <button type="button" data-favorite-toggle="marche-sandaga" data-place-name="le Marché Sandaga" aria-pressed="false" class="inline-flex items-center gap-2 rounded-lg border border-slate-300 px-4 py-2 font-semibold text-blue-700 transition hover:bg-blue-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"><span data-favorite-icon aria-hidden="true">♡</span><span data-favorite-label>Ajouter aux favoris</span></button>
+                </div>
+            </article>
+        </div>
+    </main>
+    <footer class="bg-slate-900 px-6 py-8 text-center text-white">
+        <p><a href="lieux.html" class="underline underline-offset-4 hover:text-blue-300">Découvrir les lieux</a> · <a href="index.html" class="underline underline-offset-4 hover:text-blue-300">Retour à l'accueil</a></p>
+        <p class="mt-4 text-sm text-slate-200">&copy; 2026 Dakar Découverte</p>
+    </footer>
+    <script src="favorites.js"></script>
+</body>
+</html>

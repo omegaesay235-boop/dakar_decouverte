@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440">
+  <!-- Illustration vectorielle du lac Retba, souvent appelé lac Rose. -->
+  <defs>
+    <!-- Dégradés pour le ciel chaud et les eaux rosées. -->
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#ffc0aa"/><stop offset="1" stop-color="#fff0d5"/></linearGradient>
+    <linearGradient id="lake" x2="0" y2="1"><stop stop-color="#f18f91"/><stop offset="1" stop-color="#d95176"/></linearGradient>
+  </defs>
+  <!-- Ciel, soleil, rives et étendue du lac. -->
+  <path fill="url(#sky)" d="M0 0h800v440H0z"/>
+  <circle cx="175" cy="93" r="47" fill="#ffe080"/>
+  <path fill="#d5aa86" d="M0 236q140-58 280 0t280-6 240 0v62H0z"/>
+  <path fill="url(#lake)" d="M0 274q180-18 370 0t430-6v172H0z"/>
+  <path fill="#fff0d5" d="M0 338q160-16 320 0t320-2 160 0v8q-190 24-400 2t-400 4z"/>
+  <!-- Dunes et silhouettes de récolte du sel au bord de l'eau. -->
+  <path fill="#e7c18d" d="M484 238l71-92 79 92zm126 15 67-70 64 70z"/>
+  <path fill="#faf2da" d="M514 211q41-17 82 0l-10 10h-64zM657 235q28-12 56 0l-7 8h-43z"/>
+  <path fill="#b97552" d="M96 266h16v-45h16v45h13v-59h13v59h13v-39h17v39z"/>
+  <path fill="#f5d6a5" d="M0 410q130-36 240 0t240 0 320-3v33H0z"/>
+</svg>

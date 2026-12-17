@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440">
+  <!-- Illustration vectorielle du phare situé sur les Mamelles. -->
+  <defs>
+    <!-- Dégradés du ciel et de l'océan. -->
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#85cce0"/><stop offset="1" stop-color="#e6e9d2"/></linearGradient>
+    <linearGradient id="ocean" x2="0" y2="1"><stop stop-color="#4ca7b7"/><stop offset="1" stop-color="#155874"/></linearGradient>
+  </defs>
+  <!-- Ciel, soleil, mer et relief du littoral. -->
+  <path fill="url(#sky)" d="M0 0h800v440H0z"/>
+  <circle cx="662" cy="91" r="39" fill="#ffe08a"/>
+  <path fill="url(#ocean)" d="M0 274h800v166H0z"/>
+  <path fill="#6c8c62" d="M0 333q150-78 301-9t296-17 203-4v137H0z"/>
+  <path fill="#7f9b68" d="M283 295q105-143 209-3v148H283z"/>
+  <!-- Tour, plateforme et lanterne du phare. -->
+  <path fill="#f3e7c8" d="M391 144h73l16 29-8 12-10 4 17 130H378l17-130-10-4-7-12z"/>
+  <path fill="#bd6046" d="M387 185h81l3 15h-86zM378 315h113v18H378z"/>
+  <path fill="#d75345" d="M402 113h51l16 31h-83z"/>
+  <path fill="#f8eab9" d="M407 119h41l8 17h-57z"/>
+  <path fill="#316377" d="M419 201h17v41h-17z"/>
+  <!-- Reflet clair qui stylise les vagues au premier plan. -->
+  <path fill="#fff" opacity=".8" d="M0 357q98-19 196 0t196 0 196 0 212 0v7q-110 18-212 0t-196 0-196 0-196 0z"/>
+</svg>
